@@ -1,11 +1,12 @@
 === JSON API Cincopa ===
 
+Donate link: https://www.parorrey.com/donate/
 Tags: json api, RESTful Cincopa Easy Albums
 Contributors: parorrey
-Stable tag: 2.0.1
-Requires at least: 4.6
-Requires PHP: 5.3
-Tested up to: 5.5.3
+Stable tag: 2.6.1
+Requires at least: 6.0
+Requires PHP: 8.0
+Tested up to: 7.1.5
 Text Domain: json-api-cincopa
 Domain Path: /languages
 License: GPLv2 or later
@@ -35,7 +36,7 @@ First you have to install the JSON API Plugin (http://wordpress.org/extend/plugi
 
 Then install Cincopa Plugin: Easy Albums - Buddypress users create and share images, video and audio albums - the easy way.   (https://wordpress.org/plugins/buddypress-easy-albums-photos-video-and-music-next-gen/)
 
-In order to use Cinopa Easy Albums plugin, you need Cincopa API key that you can get from Cincopa website by registering an account https://www.bluesnap.com/jsp/redirect.jsp?contractId=2948944&referrer=1086877Cincopa 
+In order to use Cincopa Easy Albums plugin, you need a Cincopa API key that you can get from the Cincopa website by registering an account at https://www.cincopa.com/
 
 
 To install JSON API Cincopa just follow these steps:
@@ -47,6 +48,38 @@ To install JSON API Cincopa just follow these steps:
 
 
 ==Changelog==
+
+= 2.6.1 =
+* Added the project donation link.
+* Bumped the maintenance release version.
+
+= 2.6.0 =
+* Tested with WordPress 7.0
+* Updated minimum PHP requirement to 8.0
+* Updated minimum WordPress requirement to 6.0
+* Fixed SQL injection vulnerability — user_id now sanitized via absint() and query uses $wpdb->prepare()
+* Replaced deprecated simplexml_load_file() with wp_remote_get() + simplexml_load_string() for proper HTTP handling
+* Updated all http:// Cincopa API URLs to https://
+* Added ABSPATH guard to prevent direct file access
+* Fixed FALSE === comparison style for PHP 8 strict mode
+* Sanitized fid input with sanitize_text_field()
+* Added rawurlencode() for URL parameters
+* Code formatting aligned with WordPress Coding Standards
+
+= 2.5.0 =
+* tagging for WordPress version 6.1.1
+
+= 2.4.0 =
+* tagging for WordPress version 6.0.1
+
+= 2.3.1 =
+* tagging for WordPress version 5.9
+
+= 2.3.0 =
+* tagging for WordPress version 5.8
+
+= 2.2.0 =
+* tagging for WordPress version 5.7
 
 = 2.0.1 =
 * tagging wordpress version

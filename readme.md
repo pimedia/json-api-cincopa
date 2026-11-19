@@ -2,10 +2,10 @@
 
 **Tags:** json api, RESTful Cincopa Easy Albums  
 **Contributors:** parorrey  
-**Stable tag:** 1.9.3  
-**Requires at least:** 4.6  
-**Requires PHP:** 5.3  
-**Tested up to:** 5.2.1  
+**Stable tag:** 2.6.1
+**Requires at least:** 6.0
+**Requires PHP:** 8.0
+**Tested up to:** 7.1.5  
 Text Domain: json-api-cincopa
 Domain Path: /languages
 **License:** GPLv2 or later  
